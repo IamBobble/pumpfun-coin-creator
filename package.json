@@ -1,0 +1,39 @@
+{
+  "name": "pumpfun-coin-creator",
+  "version": "1.0.0",
+  "description": "Create coins on pump.fun with Telegram fee claims",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "generate-keys": "node scripts/generate-keys.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "next": "14.2.3",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "@solana/web3.js": "1.95.0",
+    "@supabase/supabase-js": "2.39.0",
+    "node-telegram-bot-api": "0.64.0",
+    "tweetnacl": "1.0.3",
+    "jose": "5.0.0",
+    "axios": "1.6.0",
+    "dotenv": "16.3.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "tailwindcss": "^3.4.0",
+    "postcss": "^8.4.31",
+    "autoprefixer": "^10.4.16",
+    "eslint": "^8.54.0",
+    "eslint-config-next": "^14.2.0",
+    "@types/node": "^20.10.0",
+    "@types/react": "^18.2.37",
+    "@types/react-dom": "^18.2.15"
+  }
+}
